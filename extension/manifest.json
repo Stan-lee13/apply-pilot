@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ApplyPilot Job Saver",
+  "version": "1.0.0",
+  "description": "Save jobs from any site directly to your ApplyPilot pipeline.",
+  "permissions": ["activeTab", "storage", "scripting"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "background": { "service_worker": "background.js" },
+  "icons": { "48": "icon.png", "128": "icon.png" }
+}

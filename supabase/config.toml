@@ -1,0 +1,46 @@
+project_id = "dlcsfvyjclanosghxycq"
+
+[functions.fetch-jobs]
+verify_jwt = false
+
+[functions.match-jobs]
+verify_jwt = false
+
+[functions.generate-drafts]
+verify_jwt = false
+
+[functions.submit-application]
+verify_jwt = false
+
+[functions.auto-job-engine]
+verify_jwt = false
+
+[functions.tailor-resume]
+verify_jwt = false
+
+[functions.interview-prep]
+verify_jwt = false
+
+[functions.skill-gap]
+verify_jwt = false
+
+[functions.parse-resume]
+verify_jwt = false
+
+[functions.career-timeline]
+verify_jwt = false
+
+[functions.ghost-detector]
+verify_jwt = false
+
+[functions.salary-negotiation]
+verify_jwt = false
+
+[functions.network-intel]
+verify_jwt = false
+
+[functions.embed-jobs]
+verify_jwt = false
+
+[functions.save-job]
+verify_jwt = false

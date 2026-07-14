@@ -1,0 +1,1 @@
+ALTER TABLE public.applications ALTER COLUMN confidence_level TYPE numeric(5,2);

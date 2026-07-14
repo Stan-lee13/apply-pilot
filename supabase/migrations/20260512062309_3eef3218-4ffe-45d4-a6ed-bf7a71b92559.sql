@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX IF NOT EXISTS linkedin_connections_user_id_unique ON public.linkedin_connections (user_id);
